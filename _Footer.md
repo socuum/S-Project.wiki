@@ -5,3 +5,6 @@ Universiti Utara Malaysia
 Tel: +604-928 5051    
 Fax: +604-928 5067    
 Website: http://soc.uum.edu.my 
+
+Poster:  
+https://github.com/socuum/S-Project/wiki/Poster-Mobile-Application
