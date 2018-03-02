@@ -7,4 +7,5 @@ Fax: +604-928 5067
 Website: http://soc.uum.edu.my 
 
 Poster:  
-https://github.com/socuum/S-Project/wiki/Poster-Mobile-Application
+* https://github.com/socuum/S-Project/wiki/Poster-Mobile-Application  
+* https://github.com/socuum/S-Project/wiki/Poster-Product-Video
